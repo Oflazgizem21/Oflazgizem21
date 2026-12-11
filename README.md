@@ -1,28 +1,41 @@
 <h1 align="center">Hi 👋, I'm Gizem</h1>
-<h3 align="center">A curious computer engineering student exploring frontend and data science</h3>
-
-
-
-- 🔭 I’m recently completed [Findora (Kayıp Eşya Bulma Web Uygulaması)](https://github.com/Oflazgizem21/Findora)
-
-- 🌱 I’m currently learning **Django, SQL, OpenCV**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Oflazgizem21](https://github.com/Oflazgizem21)
-
-- 📫 How to reach me **gizemoflaz41@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gizem-oflaz-965156288/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gizem-oflaz-965156288/" height="30" width="40" /></a>
+<p align="center">
+  Computer Engineering student at Karadeniz Technical University<br/>
+  Machine learning · Computer vision · Web development
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gizem-oflaz-965156288"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:gizemoflaz41@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=oflazgizem21&show_icons=true&locale=en&layout=compact" alt="oflazgizem21" /></p>
+## 🔭 About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oflazgizem21&show_icons=true&locale=en" alt="oflazgizem21" /></p>
+- 💼 Intern at a manufacturing company, building **SAP Fiori / SAPUI5** web applications
+- 🧬 Worked on **machine learning for genomic data** (missense variant pathogenicity prediction, TEKNOFEST)
+- ✅ Recently completed **[Findora](https://github.com/Oflazgizem21/Findora)**, a lost & found web platform
+- 🌱 Currently learning **Django, SQL and OpenCV**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=oflazgizem21&" alt="oflazgizem21" /></p>
+## 🚀 Featured projects
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=oflazgizem21&label=Profile%20views&color=0e75b6&style=flat" alt="oflazgizem21" /> </p>
+| Project | Description | Tech |
+|---|---|---|
+| [Findora](https://github.com/Oflazgizem21/Findora) | Lost & found web platform | HTML, CSS |
+| [YSA-Projeleri](https://github.com/Oflazgizem21/YSA-Projeleri) | Single & multi-layer neural networks for classification/regression, MNIST | C++ |
+| [articubot_one](https://github.com/Oflazgizem21/articubot_one) | _Add a one-line description here_ | Python |
+
+## 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,django,mysql,opencv,git,github,vscode&theme=dark" alt="skills"/>
+</p>
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Oflazgizem21&theme=dark&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Oflazgizem21&color=blue" alt="Profile views"/>
+</p>
